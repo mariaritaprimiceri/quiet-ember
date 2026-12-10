@@ -1,0 +1,196 @@
+---
+title: "Quiet Ember"
+author: "Maria Rita Primiceri"
+date: "December 2026"
+date-format: "MMMM YYYY"
+format:
+  revealjs:
+    theme: default
+    embed-resources: true
+    slide-number: true
+    center: true
+    controls: true
+    progress: true
+    transition: convex
+    transition-speed: slow
+    background-transition: fade
+    title-slide-attributes:
+      data-background-color: "#2A1608"
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+          <style>
+            /* Background: warm amber gradient */
+            .reveal-viewport {
+              background: linear-gradient(135deg, #FFE0A3 0%, #F5B84C 50%, #E08F2B 100%) !important;
+            }
+            .reveal { font-family: 'Jost', sans-serif; font-size: 34px; font-weight: 400; color: #3B1F0B; }
+
+            /* Everything centered, horizontally and vertically */
+            .reveal .slides { text-align: center; }
+            .reveal .slides section { text-align: center !important; }
+
+            /* Headings */
+            .reveal h1, .reveal h2, .reveal h3 {
+              font-family: 'Playfair Display', serif; font-weight: 600;
+              color: #2A1204; text-transform: none; letter-spacing: 0.01em;
+            }
+            .reveal h1 { font-size: 2.3em; }
+            .reveal h2 { font-size: 1.7em; margin-bottom: 0.7em; }
+            .reveal h2::after {
+              content: ""; display: block; width: 70px; height: 3px;
+              margin: 0.4em auto 0; background: #7A3B00; border-radius: 2px;
+            }
+            .reveal h3 { font-size: 1.15em; font-style: italic; font-weight: 500; color: #6B2D00; }
+
+            /* Lists: no bullets, centered lines */
+            .reveal ul, .reveal ol {
+              display: block; list-style: none; margin: 0 auto; padding: 0; text-align: center;
+            }
+            .reveal li { margin: 0.5em 0; line-height: 1.35; }
+            .reveal li li { font-size: 0.85em; opacity: 0.85; margin: 0.25em 0; }
+            .reveal strong { color: #6B2D00; font-weight: 500; }
+            .reveal code {
+              background: rgba(107, 45, 0, 0.12); color: #6B2D00;
+              padding: 0.05em 0.4em; border-radius: 6px; font-size: 0.85em;
+            }
+
+            /* Dark slides (title, section titles, ending) */
+            .reveal section.has-dark-background, .reveal section.has-dark-background h1,
+            .reveal section.has-dark-background h2, .reveal section.has-dark-background h3,
+            .reveal section.has-dark-background p, .reveal section.has-dark-background li,
+            #title-slide, #title-slide h1, #title-slide p { color: #FFF1D6 !important; }
+            .reveal section.has-dark-background strong { color: #FFC866; }
+            .reveal section.has-dark-background h2::after { background: #F2A93B; }
+            #title-slide .title { font-size: 2.8em; }
+            #title-slide .author { font-size: 0.9em; letter-spacing: 0.15em; margin-top: 1.5em; }
+            #title-slide .date { font-size: 0.75em; opacity: 0.8; }
+
+            /* Controls and numbers */
+            .reveal .slide-number { color: #6B2D00; background: transparent; font-family: 'Jost', sans-serif; }
+            .reveal .progress { color: #6B2D00; }
+            .reveal .controls { color: #6B2D00; }
+
+            /* Soft entrance animation inside each slide */
+            @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+            .reveal .slides section.present h1, .reveal .slides section.present h2,
+            .reveal .slides section.present h3 { animation: rise 0.9s ease both; }
+            .reveal .slides section.present ul, .reveal .slides section.present p { animation: rise 0.9s 0.25s ease both; }
+          </style>
+---
+
+# My website project: Quiet Ember {background-color="#2A1608" transition="zoom"}
+
+## Project Overview
+
+* Academic web development project
+* Brand Concept: **Handmade Candles, Scent and Atmosphere**
+* Focus: Storytelling, Aesthetics and User experience
+
+## The Idea
+
+* Online presence for a fictional brand of handmade candles
+* Promoting slow, small-batch production: each candle has its own wax, scent and container
+* The site tells a story rather than only selling
+
+## Website Structure
+
+* **Home**: Hero with a candle drawn in CSS, brand introduction
+* **Our Story**: Values and origin of the brand
+* **The Workshop**: Production steps and process of realization
+* **Candles**: Grid with the eight products
+* **Contact**: Functional contact form
+
+## Technologies Used
+
+* **HTML**: semantic structure
+* **CSS**: variables, animations and responsive styling
+* **Bootstrap 5**: grid, components, responsive utilities
+* **JavaScript**: form validation, cookie banner, subject pre-filled from the Order button
+* **Google Fonts** and **Font Awesome**: typography and icons
+
+## Navigation Structure
+
+* The Navbar uses standard Bootstrap classes.
+* **Key Links (Section Anchors):**
+    * `#home`, `#about`, `#workshop`, `#candles`.
+    * External link to `contacts.html` and **Instagram**.
+
+## Section Highlights: Our Story & The Workshop
+
+### The 'Our Story' Section
+
+* The section focuses on the brand's origin: a kitchen table, melted beeswax and a simple idea
+* Establish an online presence that works not just as a shop, but as a narrative vehicle for the brand's identity and philosophy.
+
+---
+
+### The Workshop: The Candle Journey
+
+* This section details the process using a clear 3-step grid layout: pick the wax, blend the scent, pour and rest.
+* **Code Implementation:**
+    * **Icons:** Using Font Awesome for visual clarity.
+
+## Product Cards
+
+* **Implementation:** Using the Bootstrap grid together with a custom product card style.
+* **Functionality:** Displays 8 products (`item1.jpg` to `item8.jpg`) in 1, 2 or 4 columns depending on the screen.
+* The **Order** button opens the contact page with the product name in the link.
+
+---
+
+### Moving Strip
+
+* A simple, yet effective, design element for brand reinforcement.
+* **Code Insight:** This uses **CSS keyframes** (defined in `style.css`) to create an infinite horizontal scroll effect for the text: `QUIET EMBER •`.
+
+## Footer and Compliance
+
+* **Structure:** Standard three-column layout within the footer.
+    * Includes Quick Links, Contact Info, and Social Media link.
+* **Compliance Feature:** The inclusion of a fixed, styled **Cookie Banner** and a JavaScript handler (shows attention to modern web standards and user experience.)
+
+## Dedicated Contact Page:
+
+* This page fulfills the essential requirement of clear **customer communication**.
+* It maintains the brand aesthetic using the same **Bootstrap 5** and custom CSS variables.
+
+---
+
+### Form Implementation
+
+* The page layout uses Bootstrap's grid system and the fields use Bootstrap form classes.
+* **Key Feature: External Submission Handling.**
+    * The form action uses a third-party service called FormSubmit.
+    * This allows email submissions **without server-side scripting**, making the project portable and easy to deploy.
+
+## Long-Term Plans
+
+* Integrate a real **E-commerce** system with a shopping cart
+* Add **payment gateways**
+* Add a dedicated page for each candle
+
+## Lessons Learned
+
+* Structuring a multi-page site with reusable patterns
+* Effective use of Bootstrap components and utilities
+* Managing CSS variables for theming
+* Writing JavaScript (validation, localStorage)
+* Publishing a project with Git and GitHub Pages
+
+## Lessons Learned - Design
+
+* Importance of visual hierarchy
+* Balancing images with short, readable text
+* Choosing a consistent color palette and fonts
+* Testing responsiveness and micro-interactions
+
+# Final Conclusions {background-color="#2A1608" transition="zoom"}
+
+* Quiet Ember is a creative prototype that merges design, craft and web development
+* The project can be extended into a full e-commerce platform.
+* It demonstrates both technical skill and brand storytelling
+
+# Thank You! {background-color="#2A1608" transition="zoom"}
